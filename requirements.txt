@@ -1,0 +1,18 @@
+# Firecrawl - Web scraping
+firecrawl-py>=4.6.0
+
+# LLM Providers
+anthropic>=0.28.0
+groq>=0.4.0
+
+# Utilities
+python-dotenv>=1.0.0
+levenshtein>=0.23.0
+
+# FastAPI Backend
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+websockets>=12.0
+
+# Optional: для планирования cron задач (если нужно)
+# APScheduler==3.10.4
